@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>趙育杰的作品</title>
+<meta name="description" content="趙育杰 Leo 的專案作品：企業流程自動化、報價系統、車用儀表與物聯網。">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%231c4fc4'/><rect x='5' y='9' width='22' height='5' fill='%23b9cdf5'/><rect x='5' y='18' width='7' height='5' fill='%23ffb000'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#edf2f7;--sheet:#fff;--ink:#10254a;--soft:#4a5d7e;--blue:#1c4fc4;--pale:#b9cdf5;--amber:#ffb000}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.85 "Noto Sans TC","Microsoft JhengHei",sans-serif;color:var(--ink);background:var(--paper);text-wrap:pretty}
+a{color:var(--blue);text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+img{display:block;width:100%;height:auto}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.top{background:var(--blue);color:#fff}
+.top a{color:#fff}
+.bar{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:22px 0;font-weight:500}
+.bar nav{display:flex;gap:24px}
+.intro{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center;padding:64px 0 88px}
+h1{font-size:clamp(34px,4.6vw,56px);line-height:1.28;font-weight:900;text-wrap:balance}
+h1 span{display:inline-block}
+.intro p{margin-top:24px;max-width:32em}
+.times{display:grid;gap:30px}
+.times dt{font-weight:700;margin-bottom:8px}
+.times dd{display:grid;grid-template-columns:1fr 5.2em;align-items:center;gap:12px;line-height:1.5}
+.times dd span:first-child{height:22px;background:var(--pale);width:var(--w);transform-origin:left}
+.times dd.now span:first-child{background:var(--amber);animation:shrink 1.1s .35s cubic-bezier(.2,.7,.2,1) both}
+.times dd.now span:last-child{font-weight:700}
+.times dd+dd{margin-top:5px}
+.src{font-size:14px;opacity:.85}
+@keyframes shrink{from{width:var(--from)}}
+main{padding:72px 0 40px}
+h2{font-size:30px;line-height:1.4;font-weight:900;margin-bottom:28px}
+section+section{margin-top:88px}
+.work{background:var(--sheet);display:grid;grid-template-columns:1.35fr 1fr}
+.work+.work{margin-top:28px}
+.work .pic{background:#0b1220;display:flex;flex-direction:column;justify-content:center;gap:4px}
+.work .pic.light{background:#fff;border-right:1px solid #dbe4ef}
+.work .txt{padding:36px}
+h3{font-size:22px;line-height:1.45;font-weight:700;margin-bottom:12px}
+.txt p+p{margin-top:12px}
+.note{font-size:15px;line-height:1.75;color:var(--soft)}
+.list{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
+.list article{padding:24px 0;border-top:2px solid var(--pale)}
+.list h3{font-size:19px;margin-bottom:6px}
+.awards{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:start}
+.awards li{margin-bottom:16px}.awards ul{padding-left:1.2em}
+footer{padding:36px 0 56px;color:var(--soft);font-size:15px}
+@media(max-width:820px){.intro,.work,.awards,.list{grid-template-columns:1fr}.intro{gap:44px;padding:36px 0 60px}.work .txt{padding:26px 22px}.work .pic.light{border-right:0;border-bottom:1px solid #dbe4ef}main{padding-top:52px}section+section{margin-top:64px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="bar"><span>趙育杰 Leo</span><nav><a href="#works">作品</a><a href="#awards">獲獎</a><a href="https://github.com/leochao1212">GitHub</a></nav></div>
+  <div class="intro">
+    <div><h1><span>看懂工作</span><span>卡在哪裡，</span><span>再做工具</span><span>把它接起來。</span></h1>
+    <p>我是趙育杰，就讀高雄科技大學商務資訊應用系。我用 AI 協作開發，做過企業的報價系統、流程自動化，也做車用儀表和物聯網裝置。</p></div>
+    <div><dl class="times">
+      <div><dt>培訓課程維護，每堂課</dt><dd style="--w:85%"><span></span><span>85 分鐘</span></dd><dd class="now" style="--w:20%;--from:85%"><span></span><span>20 分鐘</span></dd></div>
+      <div><dt>LINE 訊息作業，每次任務</dt><dd style="--w:100%"><span></span><span>100 分鐘</span></dd><dd class="now" style="--w:5%;--from:100%"><span></span><span>5 分鐘</span></dd></div>
+      <div><dt>查詢客戶認證進度，每次</dt><dd style="--w:60%"><span></span><span>約 60 分鐘</span></dd><dd class="now" style="--w:5%;--from:60%"><span></span><span>5 分鐘</span></dd></div>
+    </dl><p class="src">2026 年暑假在阿里巴巴國際站台灣分公司實習的三個專案，數字取自實習成果報告。</p></div>
+  </div>
+</div></header>
+
+<main class="wrap">
+<section id="works"><h2>主要作品</h2>
+  <article class="work"><div class="pic"><img src="img/quote-ui.jpg" alt="報價系統操作畫面，左為外銷版地址與運費查詢，右為內銷版報價結果" width="1500" height="1006"></div>
+    <div class="txt"><h3>外銷與內銷報價系統</h3><p>原本業務每次報價都要查產品、查運費再手算。外銷版串接 FedEx API 查國際運費，並用 AI 把客戶貼上的地址拆成欄位；內銷版處理免運門檻、營業稅與付款方式。</p><p>系統也開放給 AI 代理呼叫，一句話就能產出報價單。報價時間縮短約七成。</p><p class="note">公司內部使用，程式碼不公開。畫面為示範資料。</p></div></article>
+
+  <article class="work"><div class="pic"><img src="img/bmw-dash.jpg" alt="BMW 儀表畫面，中央顯示檔位，上方為轉速條" width="960" height="360"><img src="img/bmw-transition.jpg" alt="切換駕駛模式時的蜂巢轉場動畫分格" width="1500" height="700" loading="lazy"></div>
+    <div class="txt"><h3>BMW iDrive 儀表與抬頭顯示</h3><p>在 BMW 原廠車機上顯示自訂儀表。我以開源專案為基礎繼續開發：移植到 iDrive 8、加入中控頁面與切換駕駛模式的轉場動畫，並另外做了一套照片儀表，實際裝在 iDrive 7 的車上測試。</p><p>最花時間的是車機只有 16 MB 的畫面記憶體，照片要先壓縮、預先載入，切換時才不會閃爍。</p><p class="note">原始專案為 DukeAPenguin 的 idrive7-EVAHUD 與 bimmer-lab，MIT 授權。上圖為原版面設計，下圖為我加入的轉場動畫，皆為模擬畫面。</p><p><a href="https://github.com/leochao1212/eva-hud">在 GitHub 看 eva-hud</a></p></div></article>
+
+  <article class="work"><div class="pic light"><img src="img/esp32.jpg" alt="ESP32 儀表介面、外殼爆炸圖與成品示意圖" width="1500" height="489" loading="lazy"></div>
+    <div class="txt"><h3>ESP32 車用數位儀表</h3><p>用 4.3 吋觸控螢幕讀取車輛即時資料，也能透過藍牙連到手機 App。外殼用 AI 輔助建模、3D 列印試裝，已修改到第四版。</p><p class="note">持續開發中，程式碼不公開。左為模擬數據，右為 AI 產生的示意圖。</p></div></article>
+</section>
+
+<section><h2>其他專案</h2><div class="list">
+  <article><h3>ESP32 鐵捲門控制器</h3><p>用手機從外面開關鐵捲門，不必改路由器設定。同一時間只允許一個動作，並限制連續按壓。</p><p><a href="https://github.com/leochao1212/esp32-garage-door-controller">在 GitHub 看鐵捲門控制器</a></p></article>
+  <article><h3>桌上型音樂與電腦監控面板</h3><p>ESP32 觸控螢幕連到電腦，顯示正在播放的音樂和系統狀態，也能當快捷鍵使用。</p></article>
+  <article><h3>工讀生打卡系統</h3><p>上下班打卡、補登、月結和 Excel 匯出，支援跨夜班，手機也能操作。</p></article>
+  <article><h3>外貿客戶管理擴充功能</h3><p>在客戶管理網頁旁加一個側邊欄，整理對話重點，並依產品資料建議回覆。</p></article>
+  <article><h3>實習專案管理面板</h3><p>追蹤里程碑和每日進度，AI 助理寫日誌時會同步更新。</p></article>
+  <article><h3>程式檢定作業報告工具</h3><p>把每次練習的 CPE 題目累積成一份可編輯的報告。</p></article>
+</div><p class="note">未附連結的專案為私人程式庫。</p></section>
+
+<section id="awards"><h2>獲獎與分享</h2><div class="awards">
+  <img src="img/award.jpg" alt="阿里巴巴國際站 FY27 APAC AI Global Trade Ambassador Award 獎狀，頒發給 AUTO JAW CO., LTD.，Taiwan" width="1500" height="1061" loading="lazy">
+  <ul>
+    <li><strong>阿里巴巴國際站亞太區 AI 代言人評選，台灣區得獎</strong>（2026 年 11 月）<br>代表丞桀股份有限公司參賽，負責參賽影片製作。<a href="https://www.instagram.com/reel/DfkR3PLy1lw/">觀看影片</a></li>
+    <li><strong>阿里巴巴國際站線上課程特邀講師</strong>（2026 年 12 月）<br>分享怎麼把 AI 工具用進日常工作。</li>
+    <li><strong>第十屆全國大專院校 B2B 跨境電商暨 AI 創新提案競賽</strong>（2026 年 1 月，團隊）<br>成果報告獎第一名、行銷大腕獎第二名、平台營運獎第三名、最強 AI 團隊佳作。</li>
+    <li><strong>阿里巴巴國際站台灣分公司最佳實習生</strong>（2026 年 7 至 8 月）</li>
+  </ul></div></section>
+</main>
+<footer class="wrap">趙育杰，2026 年 12 月。<a href="https://github.com/leochao1212">github.com/leochao1212</a></footer>
+</body></html>
